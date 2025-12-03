@@ -1,1 +1,19 @@
-{\n  "name": "onemoreshot-clone",\n  "version": "1.0.0",\n  "scripts": {\n    "dev": "vite",\n    "build": "vite build",\n    "serve": "vite preview"\n  },\n  "dependencies": {\n    "react": ">=18.0.0",\n    "react-dom": ">=18.0.0",\n    "axios": ">=0.21.1",\n    "react-router-dom": ">=6.0.0"\n  },\n  "devDependencies": {\n    "vite": ">=2.0.0",\n    "tailwindcss": ">=2.0.0"\n  }\n}
+{
+  "name": "onemoreshot-clone",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "serve": "vite preview"
+  },
+  "dependencies": {
+    "react": ">=18.0.0",
+    "react-dom": ">=18.0.0",
+    "axios": ">=0.21.1",
+    "react-router-dom": ">=6.0.0"
+  },
+  "devDependencies": {
+    "vite": ">=2.0.0",
+    "tailwindcss": ">=2.0.0"
+  }
+}
